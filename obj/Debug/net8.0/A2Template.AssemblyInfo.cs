@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("A2Template")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+c562829f251b0c6a58907a958a7aa94cac4e0332")]
 [assembly: System.Reflection.AssemblyProductAttribute("A2Template")]
 [assembly: System.Reflection.AssemblyTitleAttribute("A2Template")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

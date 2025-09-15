@@ -160,3 +160,4 @@
 /Users/nmjos/Documents/University/COMPSCI 335/A2Template/obj/Debug/net8.0/A2Template.pdb
 /Users/nmjos/Documents/University/COMPSCI 335/A2Template/obj/Debug/net8.0/A2Template.genruntimeconfig.cache
 /Users/nmjos/Documents/University/COMPSCI 335/A2Template/obj/Debug/net8.0/ref/A2Template.dll
+/Users/nmjos/Documents/University/COMPSCI 335/A2Template/obj/Debug/net8.0/A2Template.sourcelink.json
